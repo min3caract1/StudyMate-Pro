@@ -1,0 +1,21 @@
+# Entorno virtual
+venv/
+__pycache__/
+*.pyc
+
+# Archivos de PyInstaller
+build/
+dist/
+*.spec
+
+# Base de datos local (contiene datos de pruebas, puede subirse opcionalmente)
+# data/*.db
+# data/*.db.backup
+
+# Archivos de configuración local (si los hay)
+*.log
+*.tmp
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
